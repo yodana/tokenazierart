@@ -1,0 +1,19 @@
+{
+  "name": "yodana42-token",
+  "version": "1.0.0",
+  "description": "Yodana42 ERC-20 token — Hardhat v3 + viem",
+  "type": "module",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-verify": "^3.0.20",
+    "@nomicfoundation/hardhat-viem": "^3.0.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.0.0",
+    "hardhat": "^3.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "viem": "^2.0.0"
+  }
+}

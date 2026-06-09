@@ -1,0 +1,15 @@
+{
+  "name": "Yodana42 NFT",
+  "description": "NFT collection by Yodana42",
+  "image": "ipfs://bafybeidozjelgx2wx5i2fvxhk6paclcfxpbnodu2dearjlcjg6llpt4qwe",
+  "attributes": [
+    {
+      "trait_type": "Artist",
+      "value": "yodana"
+    },
+    {
+      "trait_type": "Title",
+      "value": "Yodana42 NFT"
+    }
+  ]
+}
